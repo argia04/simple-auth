@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Auth - Register & Login</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Simple Auth</h1>
+      <p class="muted">Demo registrasi & login (konvensional).</p>
+
+      <div class="grid">
+        <section class="card">
+          <h2>Registrasi</h2>
+          <label>Username</label>
+          <input id="regUsername" placeholder="misal: argyafy" />
+          <label>Password</label>
+          <input
+            id="regPassword"
+            type="password"
+            placeholder="min. 6 karakter"
+          />
+          <button id="btnRegister">Daftar</button>
+          <div id="regResult" class="result"></div>
+        </section>
+
+        <section class="card">
+          <h2>Login</h2>
+          <label>Username</label>
+          <input id="loginUsername" placeholder="misal: argyafy" />
+          <label>Password</label>
+          <input id="loginPassword" type="password" placeholder="password" />
+          <button id="btnLogin">Masuk</button>
+          <div id="loginResult" class="result"></div>
+        </section>
+      </div>
+
+      <section class="card">
+        <h2>Status</h2>
+        <div id="statusBox" class="status muted">Belum login.</div>
+        <button id="btnLogout" class="secondary">Logout (UI saja)</button>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

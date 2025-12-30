@@ -1,0 +1,61 @@
+{
+  "date": "2025-12-30T21:36:07.030Z",
+  "config": {
+    "apiUrl": "http://localhost:3001/api",
+    "iterations": 100,
+    "concurrentUsers": 100
+  },
+  "results": {
+    "responseTimeTable": {
+      "registration": {
+        "mean": "31.32",
+        "min": "26.29",
+        "max": "127.01",
+        "median": "28.89",
+        "p95": "40.31"
+      },
+      "login": {
+        "mean": "27.23",
+        "min": "26.03",
+        "max": "32.82",
+        "median": "26.82",
+        "p95": "30.44"
+      },
+      "completeFlow": {
+        "mean": "53.50",
+        "min": "52.24",
+        "max": "66.98",
+        "median": "53.05",
+        "p95": "56.10"
+      },
+      "networkBaseline": {
+        "mean": "1.98",
+        "min": "1.39",
+        "max": "19.22",
+        "median": "1.71",
+        "p95": "3.14"
+      }
+    },
+    "concurrencyTable": {
+      "successRate": "100/100",
+      "responseTime": {
+        "mean": "1333.40",
+        "min": "70.04",
+        "max": "2601.18",
+        "median": "1340.61",
+        "p95": "2499.49"
+      }
+    },
+    "overheadTable": {
+      "network": {
+        "total": "1.98",
+        "percent": "7.3"
+      },
+      "server": {
+        "total": "25.25",
+        "percent": "92.7"
+      },
+      "grandTotal": "27.23"
+    }
+  }
+}

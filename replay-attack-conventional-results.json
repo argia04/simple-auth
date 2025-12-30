@@ -1,0 +1,34 @@
+{
+  "testDate": "2025-12-30T21:30:48.013Z",
+  "apiUrl": "http://localhost:3001/api",
+  "iterations": 100,
+  "scenariosRun": [
+    1,
+    2,
+    3
+  ],
+  "results": {
+    "replaySameLoginPacket": {
+      "blocked": 0,
+      "passed": 100,
+      "errors": 0
+    },
+    "replaySameLoginPacketWithDelay": {
+      "blocked": 0,
+      "passed": 100,
+      "errors": 0
+    },
+    "replayTokenReuse": {
+      "blocked": 0,
+      "passed": 0,
+      "errors": 0
+    }
+  },
+  "summary": {
+    "totalTests": 300,
+    "totalPassed": 200,
+    "totalBlocked": 0,
+    "totalErrors": 0,
+    "passRate": 66.67
+  }
+}
